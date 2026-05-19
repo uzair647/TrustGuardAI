@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">TrustGuardAI</string>
+    <string name="app_title">TrustGuard AI</string>
+    <string name="app_subtitle">Fake Review Detection System</string>
+    <string name="hint_enter_review">Enter product review...</string>
+    <string name="btn_analyze">Analyze Review</string>
+    <string name="prediction_result">Prediction Result</string>
+    <string name="prediction_fake">⚠ Fake Review Detected</string>
+    <string name="prediction_genuine">✅ Genuine Review</string>
+    <string name="error_empty_review">Please enter a review</string>
+    <string name="error_model_failed">Model loading failed!</string>
+</resources>
